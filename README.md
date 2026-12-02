@@ -37,7 +37,7 @@ output = format_examples(sel.examples)
 - **Errors**: `SelectorError` raised with codes: `invalid_k`, `invalid_lambda`, `dimension_mismatch`, `invalid_embedding`, `pool_too_large`, `input_too_large`, `invalid_counter`.
 - **Limits**: Configurable via `max_pool` (default 10,000) and `max_input_chars` (default 20,000).
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Unlike frameworks such as LangChain's `MaxMarginalRelevanceExampleSelector`, this utility is built with zero external dependencies, features a deterministic default embedder, and offers granular, integrated token budget and duplicate suppression.
 
